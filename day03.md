@@ -30,7 +30,8 @@ Nad městem byla akropole a vodárna
 [[_res/day03/day03_20260925224425060.jpg]]
 
 Celé město bylo na vyvýšené rovné plošině nad řekou Reno
-[[_res/day03/day03_20260925224500391.jpg]]![[_res/day03/day03_20260925224521225.jpg]]
+[[_res/day03/day03_20260925224500391.jpg]]
+[[_res/day03/day03_20260925224521225.jpg]]
 [[_res/day03/day03_20260925224531732.jpg]]
 
 Odpoledne vyrážíme na náš dnešní campsite který našla Jíťa u české rodiny která už 6 let žije v Toskánsku - je to usedlost pod Monte Vitalba - místo s úžasným rozhledem a nebem plným hvězd - na jedné straně je vidět Toskánské vnitrozemí, na druhé straně je vidět moře a Elba...
