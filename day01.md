@@ -7,7 +7,7 @@ Vstáváme v 8 ráno, snídáme a balím - to je snadné, pár triček, kupa šo
 Nakonec odjíždíme z Prahy ve 12:04 - a to byl můj lehce ambiciózní plán odjíždět v 5 ráno. První zastávka České Budějovice - Makro (pivo a zmrzlina), benzínka (dáváme plnou), rakouská jednodenní známka (elektronicky). 
 
 Výměna za volantem, já podřimuju a jede Jíťa. Kolem 15:45 vidíme konečně Rakouskou část Šumavy. 
-![_res/day01/day01_20260924232110694.jpg]
+[[_res/day01/day01_20260924232110694.jpg]]
 
 Cesta zatím dobrý, přes Linec trochu zácpa, ale furt to jede. Na A9 kousek za odbočkou na Hinterstoeder výměna za volantem. Sedám k řízení, vyhybáme se Bosruckému tunelu který má mýto a jedeme přes Pyhrnpass do Liezenu kde se vracíme na A9. Pokračujeme po A9 už jen kousek, sjíždíme na Trieben a pokračujeme po B114 přes Hohentauern - Scheiben směr Klagenfurt.  Potřebujeme přejet Rakousko dřív než nám expiruje známka a taktéž nám oběma dochází šťáva, takže hledáme přes Park4Night vhodné místo na přespání. 
     
