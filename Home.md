@@ -5,6 +5,9 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 # Deníček z cesty
 * [Přípravy](day00)
 * [Den 1 - odjezd](day01)
+* [Den 2 - Pádskou nížinou na start putování](day02)
+* [Den 3 - Kainua a přesun k Volteře](day03)
+
 
 <!-- 
 * [Den 2 - Pádskou nížinou na start putování](day02)
