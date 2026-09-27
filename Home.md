@@ -7,6 +7,8 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 1 - odjezd](day01)
 * [Den 2 - Pádskou nížinou na start putování](day02)
 * [Den 3 - Kainua a přesun k Volteře](day03)
+* [Den 4 - Změna plánů - jedeme k moři](day04)
+* [Den 5 - Odpočinek u moře pokračuje](day05)
 
 
 <!-- 
