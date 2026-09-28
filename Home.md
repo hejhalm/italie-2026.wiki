@@ -9,6 +9,7 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 3 - Kainua a přesun k Volteře](day03)
 * [Den 4 - Změna plánů - jedeme k moři](day04)
 * [Den 5 - Odpočinek u moře pokračuje](day05)
+* [Den 6 - Volterra](day06)
 
 
 <!-- 
