@@ -10,6 +10,8 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 4 - Změna plánů - jedeme k moři](day04)
 * [Den 5 - Odpočinek u moře pokračuje](day05)
 * [Den 6 - Volterra](day06)
+* [Den 7 - Odpočinek u moře](day07)
+* [Den 8 - Turistika u Piombina](day08)
 
 
 <!-- 
