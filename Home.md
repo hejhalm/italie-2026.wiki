@@ -12,6 +12,8 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 6 - Volterra](day06)
 * [Den 7 - Odpočinek u moře](day07)
 * [Den 8 - Turistika u Piombina](day08)
+* [Den 9 - Zbytky města Roselle a termály u Saturnie](day09)
+* [Den 10 - Sovana, Pitigliano, cesty ve skalách a nekonečné vinice](day10)
 
 
 <!-- 
