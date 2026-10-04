@@ -14,10 +14,11 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 8 - Turistika u Piombina](day08)
 * [Den 9 - Zbytky města Roselle a termály u Saturnie](day09)
 * [Den 10 - Sovana, Pitigliano, cesty ve skalách a nekonečné vinice](day10)
+* [Den 11 - Zpět u moře](day11)
+* [Den 12 - Zážitky v Cerveteri - město mrtvých, božská pasta](day12)
 
 
 <!-- 
-* [Den 2 - Pádskou nížinou na start putování](day02)
 
 Celková statistika k 17.10.:
 - vzdálenost: 327
