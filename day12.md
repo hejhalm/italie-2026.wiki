@@ -36,7 +36,6 @@ Z Cerveteri pokračujeme opatrně severním směrem kolem Lago di Bracciano, mí
 Objíždíme Viterrbo a míříme do městečka Bomarzo, kde v 16tém století nechal vytvořit vévoda Orsini park s fantaskními sochami nazývaný Sacro Bosco. Je to spíš taková atrakce pro děti, ale proč se nepodívat na místo kde si sochaři zkoušeli tehniky, které posléze uplatňovali při stavbě chrámů a paláců v Římě...  
 [[_res/day12/day12_20261004224143069.jpg]]
 [[_res/day12/day12_20261004224010789.jpg]]
-[[_res/day12/day12_20261004224010801.jpg]]
 [[_res/day12/day12_20261004224033520.jpg]]
 [[_res/day12/day12_20261004224045309.jpg]]
 [[_res/day12/day12_20261004224056506.jpg]]
