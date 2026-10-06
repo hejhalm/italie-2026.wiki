@@ -16,6 +16,8 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 10 - Sovana, Pitigliano, cesty ve skalách a nekonečné vinice](day10)
 * [Den 11 - Zpět u moře](day11)
 * [Den 12 - Zážitky v Cerveteri - město mrtvých, božská pasta](day12)
+* [Den 13 - Orvieto](day13)
+* [Den 14 - Termální prameny střední Itálie](day14)
 
 
 <!-- 
