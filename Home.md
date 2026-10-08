@@ -18,6 +18,8 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 12 - Zážitky v Cerveteri - město mrtvých, božská pasta](day12)
 * [Den 13 - Orvieto](day13)
 * [Den 14 - Termální prameny střední Itálie](day14)
+* [Den 15 - Montepulciano a rozloučení s Etrusky](day15)
+* [Den 16 - Siena](day16)
 
 
 <!-- 
