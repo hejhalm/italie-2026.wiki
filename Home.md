@@ -22,6 +22,12 @@ Po minuloročním úspěchu [deníčku z cesty do Nepálu](https://github.com/he
 * [Den 16 - Siena](day16)
 
 
+Plán cesty: https://mapy.com/s/lubomopabo
+![img.png](img.png)
+
+![img_1.png](img_1.png)
+
+
 <!-- 
 
 Celková statistika k 17.10.:
